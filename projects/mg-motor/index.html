@@ -4,44 +4,286 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MG Motor – SEO Case Study | Đình Hảo</title>
+
 <style>
-:root{--navy:#0f2746;--teal:#2f7d7a;--muted:#687381;--line:#dde5eb;--soft:#f3f5f7}
+:root{
+  --navy:#0f2746;
+  --teal:#2f7d7a;
+  --muted:#687381;
+  --line:#dde5eb;
+  --soft:#f3f5f7;
+}
+
 *{box-sizing:border-box}
-body{margin:0;color:var(--navy);background:#fbfcfd;font:16px/1.7 system-ui,sans-serif}
-.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
-a{color:var(--teal);text-decoration:none;font-weight:700}
-header{position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid var(--line)}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
-.brand{font-weight:850;color:var(--navy)}
+
+body{
+  margin:0;
+  color:var(--navy);
+  background:#fbfcfd;
+  font:16px/1.7 system-ui,sans-serif;
+}
+
+.wrap{
+  width:min(1100px,calc(100% - 40px));
+  margin:auto;
+}
+
+a{
+  color:var(--teal);
+  text-decoration:none;
+  font-weight:700;
+}
+
+header{
+  position:sticky;
+  top:0;
+  z-index:5;
+  background:white;
+  border-bottom:1px solid var(--line);
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 0;
+}
+
+.brand{
+  font-weight:850;
+  color:var(--navy);
+}
+
 main{padding:58px 0 65px}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
-.label{color:var(--teal);font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800}
-h1{font-size:clamp(44px,7vw,78px);line-height:1.04;letter-spacing:-.05em;margin:12px 0 16px}
-h2{font-size:32px;line-height:1.18;margin:0 0 22px}
+
+.hero{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:34px;
+  align-items:center;
+}
+
+.label{
+  color:var(--teal);
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.13em;
+  font-weight:800;
+}
+
+h1{
+  font-size:clamp(44px,7vw,78px);
+  line-height:1.04;
+  letter-spacing:-.05em;
+  margin:12px 0 16px;
+}
+
+h2{
+  font-size:32px;
+  line-height:1.18;
+  margin:5px 0 22px;
+}
+
 p{margin:0;color:var(--muted)}
-.hero-image{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--soft)}
-.hero-image img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
-.stat,.panel{border:1px solid var(--line);background:white;border-radius:18px;padding:26px}
-.stat strong{display:block;font-size:clamp(36px,5vw,52px);letter-spacing:-.05em;line-height:1.1;color:var(--teal)}
-.stat span{display:block;font-size:14px;color:var(--muted);margin-top:7px}
+p+p{margin-top:12px}
+
+.hero-image{
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:var(--soft);
+}
+
+.hero-image img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  margin-top:30px;
+}
+
+.stat,.panel{
+  border:1px solid var(--line);
+  background:white;
+  border-radius:18px;
+  padding:26px;
+}
+
+.stat strong{
+  display:block;
+  font-size:clamp(36px,5vw,52px);
+  letter-spacing:-.05em;
+  line-height:1.1;
+  color:var(--teal);
+}
+
+.stat span{
+  display:block;
+  font-size:14px;
+  color:var(--muted);
+  margin-top:7px;
+}
+
 section{margin-top:44px}
-.panel dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+
+.panel dl{
+  margin:0;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
 dt{font-size:13px;color:var(--muted)}
 dd{margin:3px 0 0;font-weight:750}
-.footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted)}
-.rise{animation:rise .55s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media(max-width:720px){
-main{padding-top:34px}
-.hero{grid-template-columns:1fr}
-.stat,.panel{padding:18px}
-section{margin-top:30px}
+
+.panel ul{
+  margin:12px 0 0;
+  padding-left:22px;
 }
-@media(prefers-reduced-motion:reduce){.rise{animation:none}}
+
+.panel li+li{margin-top:8px}
+
+/* SEO STRATEGY */
+
+.strategy-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:14px;
+}
+
+.strategy-card{
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:white;
+  padding:22px;
+}
+
+.strategy-card h3{
+  margin:0 0 9px;
+  font-size:18px;
+  line-height:1.35;
+}
+
+.strategy-card p{font-size:15px}
+
+.strategy-num{
+  display:inline-block;
+  margin-bottom:10px;
+  color:var(--teal);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.08em;
+}
+
+/* PERSONAL PERSPECTIVE */
+
+.perspective{
+  border-left:3px solid var(--teal);
+  padding:22px 26px;
+  background:#edf5f4;
+  border-radius:0 14px 14px 0;
+}
+
+.perspective p{
+  color:var(--navy);
+}
+
+/* OTHER PROJECTS */
+
+.project-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:24px;
+}
+
+.project-card{
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:18px;
+  background:white;
+}
+
+.project-placeholder{
+  min-height:140px;
+  display:grid;
+  place-items:center;
+  background:var(--soft);
+  color:var(--muted);
+  font-size:13px;
+  border-bottom:1px solid var(--line);
+}
+
+.project-content{padding:20px}
+
+.project-content h3{
+  margin:5px 0 8px;
+  font-size:20px;
+}
+
+.project-content p{font-size:14px}
+
+.project-status{
+  display:inline-block;
+  margin-top:16px;
+  color:var(--muted);
+  font-size:12px;
+  font-weight:700;
+}
+
+.footer{
+  border-top:1px solid var(--line);
+  padding:24px 0;
+  color:var(--muted);
+}
+
+/* ANIMATION */
+
+.rise{
+  animation:rise .55s ease both;
+}
+
+@keyframes rise{
+  from{
+    opacity:0;
+    transform:translateY(12px);
+  }
+  to{
+    opacity:1;
+    transform:none;
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:720px){
+  main{padding-top:34px}
+
+  .hero,.strategy-grid,.project-grid{
+    grid-template-columns:1fr;
+  }
+
+  .stat,.panel{padding:18px}
+  .stats{gap:10px}
+  section{margin-top:30px}
+  h2{font-size:27px}
+  .perspective{padding:18px 20px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .rise{animation:none}
+}
 </style>
 </head>
+
 <body>
+
 <header>
   <nav class="wrap">
     <a class="brand" href="/">Đình Hảo</a>
@@ -50,55 +292,334 @@ section{margin-top:30px}
 </header>
 
 <main class="wrap">
+
+  <!-- HERO -->
+
   <div class="hero rise">
     <div>
       <div class="label">SEO Case Study · Automotive</div>
       <h1>MG Motor</h1>
       <p>Dự án SEO trong lĩnh vực ô tô.</p>
     </div>
+
     <div class="hero-image">
       <img src="/mgmotor.png" alt="Dự án SEO MG Motor">
     </div>
   </div>
 
+  <!-- KEY RESULTS -->
+
   <div class="stats rise">
+
     <div class="stat">
-      <strong>120K</strong>
+      <strong>100K</strong>
       <span>Organic Traffic / tháng</span>
     </div>
+
     <div class="stat">
       <strong>100%</strong>
-      <span>Keyword mục tiêu Top 1</span>
+      <span>Từ khóa xe MG mục tiêu đạt Top 1</span>
     </div>
+
   </div>
+
+  <!-- 01 PROJECT OVERVIEW -->
 
   <section>
     <div class="label">01 / Project Overview</div>
     <h2>Tổng quan dự án</h2>
+
     <div class="panel">
       <dl>
-        <div><dt>Thương hiệu</dt><dd>MG Motor</dd></div>
-        <div><dt>Ngành hàng</dt><dd>Automotive</dd></div>
-        <div><dt>Hạng mục</dt><dd>SEO</dd></div>
-        <div><dt>Trọng tâm</dt><dd>Traffic & Rankings</dd></div>
+        <div>
+          <dt>Thương hiệu</dt>
+          <dd>MG Motor Việt Nam</dd>
+        </div>
+
+        <div>
+          <dt>Ngành hàng</dt>
+          <dd>Automotive</dd>
+        </div>
+
+        <div>
+          <dt>Website</dt>
+          <dd>
+            <a href="https://mgmotor.vn/"
+              target="_blank"
+              rel="noopener noreferrer">
+              mgmotor.vn ↗
+            </a>
+          </dd>
+        </div>
+
+        <div>
+          <dt>Hạng mục</dt>
+          <dd>Search Engine Optimization</dd>
+        </div>
+
+        <div>
+          <dt>Trọng tâm</dt>
+          <dd>Traffic &amp; Rankings</dd>
+        </div>
       </dl>
     </div>
   </section>
 
+  <!-- 02 INITIAL SITUATION -->
+
   <section>
-    <div class="label">02 / Results</div>
-    <h2>Kết quả nổi bật</h2>
+    <div class="label">02 / Initial Situation</div>
+    <h2>Bối cảnh dự án</h2>
+
     <div class="panel">
+      <p>
+        <a href="https://mgmotor.vn/"
+          target="_blank"
+          rel="noopener noreferrer">mgmotor.vn</a>
+        là website chính thức của MG Motor tại Việt Nam.
+        Tại thời điểm tiếp nhận dự án, website chưa từng
+        triển khai SEO bài bản và tồn tại một số hạn chế:
+      </p>
+
       <ul>
-        <li>Đạt 120.000 organic traffic/tháng.</li>
-        <li>100% từ khóa mục tiêu đạt vị trí Top 1.</li>
+        <li>
+          Một số từ khóa liên quan đến các dòng xe MG
+          nằm ở cuối trang 1 hoặc trang 2 Google.
+        </li>
+
+        <li>
+          Cấu trúc website và các yếu tố Technical SEO,
+          On-page SEO chưa được tối ưu.
+        </li>
+
+        <li>
+          Hệ thống backlink tồn tại nhiều liên kết spam
+          và không liên quan đến chủ đề.
+        </li>
+
+        <li>
+          Các trang sản phẩm và nội dung blog
+          còn nhiều cơ hội tối ưu.
+        </li>
       </ul>
     </div>
   </section>
+
+  <!-- 03 OBJECTIVES -->
+
+  <section>
+    <div class="label">03 / Objectives</div>
+    <h2>Mục tiêu dự án</h2>
+
+    <div class="panel">
+      <ul style="margin-top:0">
+        <li>
+          Đưa các từ khóa mục tiêu liên quan
+          đến dòng xe MG lên Top 1 Google.
+        </li>
+
+        <li>
+          Tăng trưởng Organic Traffic.
+        </li>
+
+        <li>
+          Cải thiện nền tảng SEO và
+          trải nghiệm người dùng trên website.
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 04 SEO STRATEGY -->
+
+  <section>
+    <div class="label">04 / SEO Strategy</div>
+    <h2>Chiến lược triển khai</h2>
+
+    <div class="strategy-grid">
+
+      <article class="strategy-card">
+        <span class="strategy-num">01</span>
+        <h3>Backlink Audit</h3>
+        <p>
+          Rà soát hồ sơ backlink, xác định liên kết
+          spam, lệch chủ đề và gửi tệp Disavow.
+        </p>
+      </article>
+
+      <article class="strategy-card">
+        <span class="strategy-num">02</span>
+        <h3>Technical SEO</h3>
+        <p>
+          Audit và tối ưu các yếu tố kỹ thuật
+          ảnh hưởng đến hiệu suất SEO của website.
+        </p>
+      </article>
+
+      <article class="strategy-card">
+        <span class="strategy-num">03</span>
+        <h3>Onsite &amp; On-page SEO</h3>
+        <p>
+          Tối ưu cấu trúc website, nội dung trang
+          và trải nghiệm người dùng.
+        </p>
+      </article>
+
+      <article class="strategy-card">
+        <span class="strategy-num">04</span>
+        <h3>Product Page Optimization</h3>
+        <p>
+          Audit và tối ưu landing page
+          của các dòng xe MG.
+        </p>
+      </article>
+
+      <article class="strategy-card">
+        <span class="strategy-num">05</span>
+        <h3>Content Audit</h3>
+        <p>
+          Rà soát và tối ưu hệ thống
+          nội dung blog hiện có.
+        </p>
+      </article>
+
+      <article class="strategy-card">
+        <span class="strategy-num">06</span>
+        <h3>Digital PR</h3>
+        <p>
+          Triển khai bài PR trên báo chí nhằm
+          hỗ trợ độ nhận diện thương hiệu và SEO.
+        </p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- 05 RESULTS -->
+
+  <section>
+    <div class="label">05 / Results</div>
+    <h2>Kết quả đạt được</h2>
+
+    <div class="panel">
+      <ul style="margin-top:0">
+        <li>
+          <strong>100%</strong> từ khóa xe MG
+          trong bộ từ khóa mục tiêu đạt vị trí Top 1 Google.
+        </li>
+
+        <li>
+          Website tăng lên
+          <strong>100.000 organic traffic/tháng.</strong>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Bổ sung ảnh minh chứng kết quả tại đây -->
+
+  </section>
+
+  <!-- 06 PERSONAL PERSPECTIVE -->
+
+  <section>
+    <div class="label">06 / Personal Perspective</div>
+    <h2>Góc nhìn cá nhân</h2>
+
+    <div class="perspective">
+      <p>
+        Các thương hiệu lớn thường có lợi thế
+        về độ nhận diện, Authority và nguồn lực đầu tư.
+        Điều này tạo nền tảng thuận lợi
+        cho việc triển khai SEO.
+      </p>
+
+      <p>
+        Bên cạnh những dự án có thương hiệu sẵn,
+        tôi cũng có kinh nghiệm xây dựng nền tảng SEO
+        và phát triển Organic Traffic cho các doanh nghiệp
+        từ giai đoạn ban đầu.
+      </p>
+    </div>
+  </section>
+
+  <!-- 07 OTHER PROJECTS -->
+
+  <section>
+    <div class="label">07 / Other Projects</div>
+    <h2>Các dự án SEO từ con số 0</h2>
+
+    <div class="project-grid">
+
+      <!-- PROJECT 01 -->
+
+      <article class="project-card">
+        <div class="project-placeholder">
+          Hình ảnh dự án
+        </div>
+
+        <div class="project-content">
+          <div class="label">Dự án 01</div>
+          <h3>Đang cập nhật</h3>
+          <p>
+            Thông tin và kết quả dự án
+            sẽ được bổ sung.
+          </p>
+          <span class="project-status">
+            Case Study · Sắp cập nhật
+          </span>
+        </div>
+      </article>
+
+      <!-- PROJECT 02 -->
+
+      <article class="project-card">
+        <div class="project-placeholder">
+          Hình ảnh dự án
+        </div>
+
+        <div class="project-content">
+          <div class="label">Dự án 02</div>
+          <h3>Đang cập nhật</h3>
+          <p>
+            Thông tin và kết quả dự án
+            sẽ được bổ sung.
+          </p>
+          <span class="project-status">
+            Case Study · Sắp cập nhật
+          </span>
+        </div>
+      </article>
+
+      <!-- PROJECT 03 -->
+
+      <article class="project-card">
+        <div class="project-placeholder">
+          Hình ảnh dự án
+        </div>
+
+        <div class="project-content">
+          <div class="label">Dự án 03</div>
+          <h3>Đang cập nhật</h3>
+          <p>
+            Thông tin và kết quả dự án
+            sẽ được bổ sung.
+          </p>
+          <span class="project-status">
+            Case Study · Sắp cập nhật
+          </span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
 </main>
 
 <footer class="footer">
-  <div class="wrap">Đình Hảo · SEO Specialist</div>
+  <div class="wrap">
+    Đình Hảo · SEO Specialist
+  </div>
 </footer>
+
 </body>
 </html>
