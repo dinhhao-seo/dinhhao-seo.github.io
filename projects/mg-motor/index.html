@@ -1,1 +1,104 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MG Motor – SEO Case Study | Đình Hảo</title>
+<style>
+:root{--navy:#0f2746;--teal:#2f7d7a;--muted:#687381;--line:#dde5eb;--soft:#f3f5f7}
+*{box-sizing:border-box}
+body{margin:0;color:var(--navy);background:#fbfcfd;font:16px/1.7 system-ui,sans-serif}
+.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+a{color:var(--teal);text-decoration:none;font-weight:700}
+header{position:sticky;top:0;z-index:5;background:white;border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.brand{font-weight:850;color:var(--navy)}
+main{padding:58px 0 65px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.label{color:var(--teal);font-size:12px;text-transform:uppercase;letter-spacing:.13em;font-weight:800}
+h1{font-size:clamp(44px,7vw,78px);line-height:1.04;letter-spacing:-.05em;margin:12px 0 16px}
+h2{font-size:32px;line-height:1.18;margin:0 0 22px}
+p{margin:0;color:var(--muted)}
+.hero-image{overflow:hidden;border:1px solid var(--line);border-radius:20px;background:var(--soft)}
+.hero-image img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:30px}
+.stat,.panel{border:1px solid var(--line);background:white;border-radius:18px;padding:26px}
+.stat strong{display:block;font-size:clamp(36px,5vw,52px);letter-spacing:-.05em;line-height:1.1;color:var(--teal)}
+.stat span{display:block;font-size:14px;color:var(--muted);margin-top:7px}
+section{margin-top:44px}
+.panel dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+dt{font-size:13px;color:var(--muted)}
+dd{margin:3px 0 0;font-weight:750}
+.footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted)}
+.rise{animation:rise .55s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:720px){
+main{padding-top:34px}
+.hero{grid-template-columns:1fr}
+.stat,.panel{padding:18px}
+section{margin-top:30px}
+}
+@media(prefers-reduced-motion:reduce){.rise{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="/">Đình Hảo</a>
+    <a href="/#featured-projects">← Tất cả dự án</a>
+  </nav>
+</header>
 
+<main class="wrap">
+  <div class="hero rise">
+    <div>
+      <div class="label">SEO Case Study · Automotive</div>
+      <h1>MG Motor</h1>
+      <p>Dự án SEO trong lĩnh vực ô tô.</p>
+    </div>
+    <div class="hero-image">
+      <img src="/mgmotor.png" alt="Dự án SEO MG Motor">
+    </div>
+  </div>
+
+  <div class="stats rise">
+    <div class="stat">
+      <strong>120K</strong>
+      <span>Organic Traffic / tháng</span>
+    </div>
+    <div class="stat">
+      <strong>100%</strong>
+      <span>Keyword mục tiêu Top 1</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="label">01 / Project Overview</div>
+    <h2>Tổng quan dự án</h2>
+    <div class="panel">
+      <dl>
+        <div><dt>Thương hiệu</dt><dd>MG Motor</dd></div>
+        <div><dt>Ngành hàng</dt><dd>Automotive</dd></div>
+        <div><dt>Hạng mục</dt><dd>SEO</dd></div>
+        <div><dt>Trọng tâm</dt><dd>Traffic & Rankings</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="label">02 / Results</div>
+    <h2>Kết quả nổi bật</h2>
+    <div class="panel">
+      <ul>
+        <li>Đạt 120.000 organic traffic/tháng.</li>
+        <li>100% từ khóa mục tiêu đạt vị trí Top 1.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">Đình Hảo · SEO Specialist</div>
+</footer>
+</body>
+</html>
