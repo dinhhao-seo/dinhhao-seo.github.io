@@ -1,0 +1,1026 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>LT Pacific – SEO Case Study | Đình Hảo</title>
+<meta name="description" content="SEO Case Study LT Pacific: tối ưu Technical SEO và GEO, đạt KPI chỉ sau 3 tháng và 91% bộ từ khóa Top 10 sau 6 tháng.">
+<link rel="canonical" href="https://dinhhao-seo.github.io/projects/lt-pacific/">
+
+<style>
+:root{
+  --navy:#0f2746;
+  --teal:#2f7d7a;
+  --muted:#687381;
+  --line:#dde5eb;
+  --soft:#f3f5f7;
+  --max:1180px;
+  --shadow:0 18px 50px rgba(15,39,70,.10);
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  color:var(--navy);
+  background:#fbfcfd;
+  font:16px/1.7 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+}
+
+.wrap{
+  width:min(1100px,calc(100% - 40px));
+  margin:auto;
+}
+
+a{color:var(--teal);text-decoration:none;font-weight:700}
+button{font:inherit}
+svg{display:block}
+
+/* HEADER */
+
+.nav{
+  position:sticky;
+  top:0;
+  z-index:40;
+  background:rgba(255,255,255,.78);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(221,229,235,.75);
+}
+
+.nav-inner{
+  width:min(var(--max),calc(100% - 48px));
+  height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  position:relative;
+}
+
+.nav a{color:inherit;font-weight:inherit}
+
+.nav .brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:800;
+  color:var(--navy);
+  letter-spacing:-.02em;
+}
+
+.brand-mark{
+  width:38px;
+  height:38px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  color:white;
+  background:linear-gradient(145deg,var(--navy),var(--teal));
+  box-shadow:0 8px 22px rgba(15,39,70,.2);
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:24px;
+  font-size:13px;
+  color:#425064;
+}
+
+.nav-links a{
+  position:relative;
+  padding:8px 0;
+}
+
+.nav-links a:after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:100%;
+  bottom:1px;
+  height:2px;
+  background:var(--teal);
+  transition:.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+  color:var(--navy);
+}
+
+.nav-links a:hover:after,
+.nav-links a.active:after{
+  right:0;
+}
+
+.nav-actions{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.icon-btn,.print-btn{
+  border:1px solid var(--line);
+  background:white;
+  color:var(--navy);
+  min-height:42px;
+  border-radius:12px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  cursor:pointer;
+  transition:.2s ease;
+}
+
+.icon-btn{width:42px}
+
+.print-btn{
+  padding:0 14px;
+  font-weight:700;
+  font-size:13px;
+}
+
+.icon-btn:hover,.print-btn:hover{
+  transform:translateY(-1px);
+  border-color:#b9c9d4;
+  box-shadow:0 8px 22px rgba(15,39,70,.09);
+}
+
+.menu{display:none}
+
+/* HERO */
+
+main{padding:58px 0 65px}
+
+.hero{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:34px;
+  align-items:center;
+}
+
+.label{
+  color:var(--teal);
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.13em;
+  font-weight:800;
+}
+
+h1{
+  font-size:clamp(44px,7vw,78px);
+  line-height:1.04;
+  letter-spacing:-.05em;
+  margin:12px 0 16px;
+}
+
+h2{
+  font-size:32px;
+  line-height:1.18;
+  margin:5px 0 22px;
+}
+
+p{margin:0;color:var(--muted)}
+p+p{margin-top:12px}
+
+.hero-image{
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:var(--soft);
+}
+
+.hero-image img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+}
+
+/* KEY STATS */
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:30px;
+}
+
+.stat,.panel{
+  border:1px solid var(--line);
+  background:white;
+  border-radius:18px;
+  padding:26px;
+}
+
+.stat{min-width:0}
+
+.stat strong{
+  display:block;
+  font-size:clamp(28px,4vw,48px);
+  letter-spacing:-.05em;
+  line-height:1.1;
+  color:var(--teal);
+}
+
+.stat span{
+  display:block;
+  font-size:14px;
+  color:var(--muted);
+  margin-top:7px;
+}
+
+/* SECTIONS */
+
+section{margin-top:44px}
+
+.panel dl{
+  margin:0;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+dt{font-size:13px;color:var(--muted)}
+dd{margin:3px 0 0;font-weight:750}
+
+.panel ul{
+  margin:12px 0 0;
+  padding-left:22px;
+}
+
+.panel li+li{margin-top:8px}
+
+.panel h3{
+  margin:25px 0 5px;
+  font-size:18px;
+}
+
+.panel p,.panel li{color:var(--muted)}
+
+.panel strong{color:var(--navy)}
+
+/* SEO STRATEGY */
+
+.phase-stack{
+  display:grid;
+  gap:14px;
+}
+
+.phase{
+  display:grid;
+  grid-template-columns:46px minmax(0,1fr);
+  align-items:start;
+  gap:16px;
+}
+
+.phase-no{
+  display:grid;
+  place-items:center;
+  width:46px;
+  height:46px;
+  border:1px solid #cbe0de;
+  border-radius:12px;
+  background:#edf5f4;
+  color:var(--teal);
+  font-weight:800;
+}
+
+.phase h3{
+  margin:3px 0 10px;
+  font-size:20px;
+  line-height:1.35;
+}
+
+.phase ul{margin-top:0}
+
+/* RESULTS TABLE */
+
+.data-table{
+  border-collapse:collapse;
+  width:100%;
+  font-size:15px;
+  text-align:left;
+}
+
+.data-table th,.data-table td{
+  padding:15px 20px;
+  vertical-align:middle;
+  border-bottom:1px solid var(--line);
+}
+
+.data-table th{
+  background:var(--soft);
+  color:var(--navy);
+  font-weight:800;
+}
+
+.data-table tr:last-child td{border-bottom:0}
+
+.data-table tbody tr:nth-child(even){
+  background:#f9fbfc;
+}
+
+.table-scroll{
+  overflow:auto;
+  max-width:100%;
+}
+
+.results-table{min-width:570px}
+
+.result-number{
+  color:var(--teal);
+  font-size:19px;
+  font-weight:850;
+}
+
+.positive{
+  color:var(--teal);
+  font-weight:750;
+}
+
+.result-summary{
+  margin:20px 0 15px;
+  padding:16px 18px;
+  background:#edf5f4;
+  border-left:3px solid var(--teal);
+  border-radius:0 10px 10px 0;
+}
+
+/* RESULT IMAGE */
+
+.result-figure{
+  margin:24px 0 0;
+}
+
+.result-figure a{
+  display:block;
+}
+
+.result-figure img{
+  display:block;
+  width:100%;
+  height:auto;
+  border:1px solid var(--line);
+  border-radius:12px;
+}
+
+.result-figure figcaption{
+  margin-top:9px;
+  text-align:center;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* KEY TAKEAWAYS */
+
+.perspective{
+  border-left:3px solid var(--teal);
+  padding:22px 26px;
+  background:#edf5f4;
+  border-radius:0 14px 14px 0;
+}
+
+.perspective h3{
+  font-size:21px;
+  color:var(--navy);
+  margin:0 0 10px;
+  line-height:1.35;
+}
+
+.perspective p{color:var(--navy)}
+
+.back-link{margin-top:38px}
+
+/* FOOTER */
+
+.footer{
+  border-top:1px solid var(--line);
+  padding:24px 0;
+  color:var(--muted);
+}
+
+/* ANIMATION */
+
+.rise{
+  animation:rise .55s ease both;
+}
+
+@keyframes rise{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:none}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:980px){
+
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:64px;
+    right:0;
+    min-width:220px;
+    padding:12px;
+    background:white;
+    border:1px solid var(--line);
+    border-radius:16px;
+    box-shadow:var(--shadow);
+    flex-direction:column;
+    align-items:stretch;
+    gap:2px;
+  }
+
+  .nav-links.open{display:flex}
+
+  .nav-links a{
+    padding:10px 12px;
+    border-radius:10px;
+  }
+
+  .nav-links a:hover{background:var(--soft)}
+
+  .menu{display:inline-flex}
+}
+
+@media(max-width:720px){
+
+  .nav-inner{
+    height:66px;
+    width:calc(100% - 32px);
+  }
+
+  .print-btn span{display:none}
+  main{padding-top:34px}
+
+  .hero{
+    grid-template-columns:1fr;
+    gap:22px;
+  }
+
+  .stats{
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+
+  .stat strong{
+    font-size:clamp(24px,7vw,38px);
+  }
+
+  .stat span{
+    font-size:12px;
+  }
+
+  .stat,.panel{padding:18px}
+  section{margin-top:30px}
+  h2{font-size:27px}
+
+  .data-table th,.data-table td{
+    padding:12px;
+    font-size:13px;
+  }
+
+  .phase{
+    grid-template-columns:1fr;
+    gap:10px;
+  }
+
+  .phase h3{font-size:18px}
+  .panel dl{grid-template-columns:1fr}
+  .perspective{padding:18px 20px}
+}
+
+@media(max-width:360px){
+  .nav-inner{gap:10px}
+  .nav-actions{gap:6px}
+  .nav .brand{gap:8px}
+  .print-btn{padding:0 8px}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .rise{animation:none}
+}
+
+@media print{
+  .nav{display:none!important}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .phase,.stat,.result-figure{break-inside:avoid}
+  .results-table{min-width:0}
+  .rise{animation:none}
+  .back-link{display:none}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<nav class="nav" aria-label="Điều hướng chính">
+
+  <div class="wrap nav-inner">
+
+    <a class="brand" href="/#main">
+      <span class="brand-mark">H.</span>
+      <span>Đình Hảo</span>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+      <a href="/#about">Giới thiệu</a>
+      <a href="/#brands">Brands đã từng hợp tác</a>
+      <a href="/#career-experience">Kinh nghiệm</a>
+      <a href="/#featured-projects" class="active">Dự án</a>
+      <a href="/#skills">Kỹ năng</a>
+      <a href="/#career-education">Học vấn</a>
+    </div>
+
+    <div class="nav-actions">
+
+      <button class="icon-btn menu"
+        id="menuBtn"
+        type="button"
+        aria-label="Mở menu"
+        aria-expanded="false">
+
+        <svg width="18" height="18" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+
+      </button>
+
+      <a class="icon-btn"
+        href="mailto:tdhao81@gmail.com"
+        aria-label="Gửi email">
+
+        <svg width="17" height="17" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M4 5h16v14H4z"/>
+          <path d="m4 6 8 7 8-7"/>
+        </svg>
+
+      </a>
+
+      <button class="print-btn" id="printBtn" type="button">
+
+        <svg width="17" height="17" viewBox="0 0 24 24"
+          fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M7 8V3h10v5M7 17H4V9h16v8h-3"/>
+          <path d="M7 14h10v7H7z"/>
+        </svg>
+
+        <span>In / PDF</span>
+
+      </button>
+
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <!-- HERO -->
+
+  <div class="hero rise">
+
+    <div>
+
+      <div class="label">
+        SEO Case Study · Real Estate · Technical SEO · GEO
+      </div>
+
+      <h1>LT Pacific</h1>
+
+      <p>
+        Tối ưu nền tảng kỹ thuật và nội dung theo định hướng
+        SEO &amp; GEO để cải thiện hiệu suất tìm kiếm.
+      </p>
+
+    </div>
+
+    <div class="hero-image">
+      <img src="/nha-o-uc-17.png" alt="Dự án SEO LT Pacific">
+    </div>
+
+  </div>
+
+  <!-- KEY STATS -->
+
+  <div class="stats rise">
+
+    <div class="stat">
+      <strong>91%</strong>
+      <span>Từ khóa đạt Top 10</span>
+    </div>
+
+    <div class="stat">
+      <strong>3 tháng</strong>
+      <span>Thời gian đạt KPI</span>
+    </div>
+
+    <div class="stat">
+      <strong>6 tháng</strong>
+      <span>Thời gian đạt 91% Top 10</span>
+    </div>
+
+  </div>
+
+  <!-- 01 PROJECT OVERVIEW -->
+
+  <section>
+
+    <div class="label">01 / Project Overview</div>
+    <h2>Tổng quan dự án</h2>
+
+    <div class="panel">
+
+      <dl>
+
+        <div>
+          <dt>Thương hiệu</dt>
+          <dd>LT Pacific</dd>
+        </div>
+
+        <div>
+          <dt>Lĩnh vực</dt>
+          <dd>Bất động sản Úc</dd>
+        </div>
+
+        <div>
+          <dt>Khách hàng mục tiêu</dt>
+          <dd>Người Việt Nam có nhu cầu mua bất động sản tại Úc</dd>
+        </div>
+
+        <div>
+          <dt>Hiện trạng ban đầu</dt>
+          <dd>Website đã từng triển khai SEO nhưng chưa hiệu quả</dd>
+        </div>
+
+        <div>
+          <dt>Trọng tâm</dt>
+          <dd>Technical SEO, Content Optimization, GEO</dd>
+        </div>
+
+        <div>
+          <dt>Thời hạn hợp đồng</dt>
+          <dd>9 tháng</dd>
+        </div>
+
+      </dl>
+
+    </div>
+
+  </section>
+
+  <!-- 02 INITIAL SITUATION -->
+
+  <section>
+
+    <div class="label">02 / Initial Situation</div>
+    <h2>Bối cảnh dự án</h2>
+
+    <div class="panel">
+
+      <p>
+        LT Pacific là doanh nghiệp chuyên tư vấn và hỗ trợ
+        người Việt Nam tìm hiểu, lựa chọn và mua bất động sản tại Úc.
+      </p>
+
+      <p>
+        Trước thời điểm tôi tiếp nhận dự án, website đã từng
+        triển khai SEO nhưng chưa đạt được hiệu quả kỳ vọng.
+        Qua quá trình đánh giá ban đầu, tôi nhận thấy các vấn đề
+        kỹ thuật đang là một trong những rào cản chính
+        đối với hiệu suất SEO của website.
+      </p>
+
+      <h3>Thách thức</h3>
+
+      <ul>
+
+        <li>
+          Website được lập trình riêng, tồn tại nhiều lỗi kỹ thuật
+          ảnh hưởng đến khả năng thu thập dữ liệu và lập chỉ mục.
+        </li>
+
+        <li>
+          Phát sinh nhiều URL lỗi, URL trùng lặp
+          và URL không cần thiết.
+        </li>
+
+        <li>
+          Cấu trúc danh mục bất động sản thiếu nhất quán.
+        </li>
+
+        <li>
+          Tài nguyên thu thập dữ liệu của Googlebot
+          chưa được phân bổ hiệu quả.
+        </li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+  <!-- 03 OBJECTIVES -->
+
+  <section>
+
+    <div class="label">03 / Objectives</div>
+    <h2>Mục tiêu dự án</h2>
+
+    <div class="panel">
+
+      <p>
+        Đưa <strong>65% bộ từ khóa cam kết vào Top 10 Google
+        trong vòng 9 tháng</strong> triển khai SEO.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- 04 SEO STRATEGY -->
+
+  <section>
+
+    <div class="label">04 / SEO Strategy</div>
+    <h2>Chiến lược triển khai</h2>
+
+    <div class="phase-stack">
+
+      <!-- PHASE 01 -->
+
+      <article class="panel phase">
+
+        <div class="phase-no">01</div>
+
+        <div>
+
+          <h3>Giai đoạn 1 — Technical SEO Audit</h3>
+
+          <ul>
+
+            <li>
+              Audit toàn diện hệ thống kỹ thuật của website.
+            </li>
+
+            <li>
+              Xác định và xử lý các URL lỗi, URL trùng lặp
+              và URL phát sinh không cần thiết.
+            </li>
+
+            <li>
+              Rà soát, chuẩn hóa cấu trúc danh mục bất động sản.
+            </li>
+
+            <li>
+              Tối ưu khả năng Crawl &amp; Indexing.
+            </li>
+
+            <li>
+              Tối ưu và gửi lại XML Sitemap.
+            </li>
+
+          </ul>
+
+        </div>
+
+      </article>
+
+      <!-- PHASE 02 -->
+
+      <article class="panel phase">
+
+        <div class="phase-no">02</div>
+
+        <div>
+
+          <h3>Giai đoạn 2 — Technical SEO &amp; Onsite Optimization</h3>
+
+          <ul>
+
+            <li>
+              Phối hợp trực tiếp với đội ngũ Developer của khách hàng
+              để xử lý các vấn đề kỹ thuật đã xác định.
+            </li>
+
+            <li>
+              Tối ưu cấu trúc website và các yếu tố Onsite SEO.
+            </li>
+
+            <li>
+              Đảm bảo công cụ tìm kiếm có thể truy cập,
+              thu thập dữ liệu và hiểu chính xác nội dung
+              cần lập chỉ mục.
+            </li>
+
+          </ul>
+
+        </div>
+
+      </article>
+
+      <!-- PHASE 03 -->
+
+      <article class="panel phase">
+
+        <div class="phase-no">03</div>
+
+        <div>
+
+          <h3>Giai đoạn 3 — Content &amp; GEO Optimization</h3>
+
+          <ul>
+
+            <li>
+              Rà soát và tối ưu nội dung hiện có theo định hướng
+              SEO và Generative Engine Optimization (GEO).
+            </li>
+
+            <li>
+              Tập trung nâng cao tính hữu ích, mức độ liên quan
+              và chất lượng thông tin dành cho khách hàng mục tiêu.
+            </li>
+
+            <li>
+              Tối ưu nội dung nhằm hỗ trợ khả năng hiển thị
+              trên công cụ tìm kiếm truyền thống và AI Search.
+            </li>
+
+          </ul>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- 05 RESULTS -->
+
+  <section>
+
+    <div class="label">05 / Results</div>
+    <h2>Kết quả đạt được</h2>
+
+    <div class="panel">
+
+      <div class="table-scroll"
+        role="region"
+        aria-label="Bảng so sánh KPI và kết quả"
+        tabindex="0">
+
+        <table class="data-table results-table">
+
+          <thead>
+            <tr>
+              <th scope="col">Giai đoạn</th>
+              <th scope="col">KPI cam kết</th>
+              <th scope="col">Kết quả thực tế</th>
+              <th scope="col">Vượt KPI</th>
+            </tr>
+          </thead>
+
+          <tbody>
+
+            <tr>
+              <td>Tháng thứ 3</td>
+              <td>65%</td>
+              <td class="result-number">68%</td>
+              <td class="positive">+3 điểm %</td>
+            </tr>
+
+            <tr>
+              <td>Tháng thứ 6</td>
+              <td>65%</td>
+              <td class="result-number">91%</td>
+              <td class="positive">+26 điểm %</td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+      <p class="result-summary">
+
+        <strong>Hoàn thành KPI trước thời hạn 6 tháng.</strong>
+        Sau 6 tháng, tỷ lệ từ khóa đạt Top 10 vượt KPI
+        cam kết 26 điểm phần trăm.
+
+      </p>
+
+      <p>
+        Kết quả này cho thấy việc xác định đúng rào cản kỹ thuật,
+        ưu tiên tối ưu nền tảng website và nâng cao chất lượng
+        nội dung đã góp phần cải thiện hiệu suất SEO của dự án.
+      </p>
+
+      <!-- RESULT IMAGE -->
+
+      <figure class="result-figure">
+
+        <a href="/ltpacificbcseo.jpg"
+          target="_blank"
+          rel="noopener"
+          aria-label="Mở ảnh báo cáo SEO LT Pacific">
+
+          <img src="/ltpacificbcseo.jpg"
+            alt="Báo cáo kết quả SEO dự án LT Pacific"
+            loading="lazy"
+            decoding="async">
+
+        </a>
+
+        <figcaption>
+          Báo cáo hiệu suất SEO dự án LT Pacific.
+        </figcaption>
+
+      </figure>
+
+    </div>
+
+  </section>
+
+  <!-- 06 KEY TAKEAWAYS -->
+
+  <section>
+
+    <div class="label">06 / Key Takeaways</div>
+    <h2>Bài học rút ra</h2>
+
+    <div class="perspective">
+
+      <h3>Technical SEO là nền tảng của SEO &amp; GEO</h3>
+
+      <p>
+        Authority, nội dung hữu ích và backlink chất lượng
+        là những yếu tố quan trọng giúp website nâng cao
+        năng lực cạnh tranh trên công cụ tìm kiếm.
+      </p>
+
+      <p>
+        Tuy nhiên, Technical SEO là điều kiện nền tảng
+        để công cụ tìm kiếm có thể tiếp cận, thu thập dữ liệu
+        và lập chỉ mục nội dung một cách hiệu quả.
+      </p>
+
+      <p>
+        <strong>
+          Quan điểm của tôi là mọi dự án SEO/GEO cần ưu tiên
+          xác định và xử lý các rào cản kỹ thuật trước khi
+          đầu tư mở rộng nội dung và xây dựng Authority.
+        </strong>
+      </p>
+
+    </div>
+
+  </section>
+
+  <div class="back-link">
+
+    <a href="/#featured-projects">
+      ← Xem tất cả dự án SEO
+    </a>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+
+  <div class="wrap">
+    Đình Hảo · SEO Specialist
+  </div>
+
+</footer>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+  const open = navLinks.classList.toggle('open');
+  menuBtn.setAttribute('aria-expanded', String(open));
+});
+
+navLinks.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    navLinks.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  });
+});
+
+document.getElementById('printBtn')
+  .addEventListener('click', () => window.print());
+</script>
+
+</body>
+</html>
