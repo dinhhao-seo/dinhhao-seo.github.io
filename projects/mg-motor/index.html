@@ -299,29 +299,59 @@ dd{margin:3px 0 0;font-weight:750}
 
 .project-grid{
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-columns:repeat(2,minmax(0,1fr));
   gap:16px;
   margin-top:24px;
 }
 
 .project-card{
+  display:flex;
+  flex-direction:column;
   overflow:hidden;
   border:1px solid var(--line);
   border-radius:18px;
   background:white;
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:inherit;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
 }
 
-.project-placeholder{
-  min-height:140px;
-  display:grid;
-  place-items:center;
+.project-card:hover{
+  transform:translateY(-4px);
+  border-color:#b9d5d2;
+  box-shadow:0 14px 30px rgba(15,39,70,.10);
+}
+
+.project-card:focus-visible{
+  outline:3px solid var(--teal);
+  outline-offset:3px;
+}
+
+.project-image{
+  overflow:hidden;
   background:var(--soft);
-  color:var(--muted);
-  font-size:13px;
   border-bottom:1px solid var(--line);
 }
 
-.project-content{padding:20px}
+.project-image img{
+  display:block;
+  width:100%;
+  aspect-ratio:16/9;
+  object-fit:cover;
+  transition:transform .4s ease;
+}
+
+.project-card:hover .project-image img{
+  transform:scale(1.035);
+}
+
+.project-content{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  padding:20px;
+}
 
 .project-content h3{
   margin:5px 0 8px;
@@ -331,11 +361,40 @@ dd{margin:3px 0 0;font-weight:750}
 .project-content p{font-size:14px}
 
 .project-status{
+  display:block;
+  margin-top:auto;
+  padding-top:16px;
+  color:var(--teal);
+  font-size:13px;
+  font-weight:800;
+}
+
+.recovery-note{
+  margin-top:20px;
+  padding:22px 26px;
+  border-left:3px solid var(--teal);
+  border-radius:0 14px 14px 0;
+  background:#edf5f4;
+}
+
+.recovery-note h3{
+  margin:5px 0 8px;
+  font-size:20px;
+  line-height:1.35;
+}
+
+.recovery-note a{
   display:inline-block;
-  margin-top:16px;
-  color:var(--muted);
-  font-size:12px;
-  font-weight:700;
+  margin-top:12px;
+  font-weight:800;
+  color:var(--teal);
+}
+
+.recovery-note a:hover{text-decoration:underline}
+
+@media(prefers-reduced-motion:reduce){
+  .project-card,.project-image img{transition:none}
+  .project-card:hover,.project-card:hover .project-image img{transform:none}
 }
 
 .footer{
@@ -712,37 +771,39 @@ dd{margin:3px 0 0;font-weight:750}
 
     <div class="project-grid">
 
-      <article class="project-card">
-        <div class="project-placeholder">Hình ảnh dự án</div>
-        <div class="project-content">
-          <div class="label">Dự án 01</div>
-          <h3>Đang cập nhật</h3>
-          <p>Thông tin và kết quả dự án sẽ được bổ sung.</p>
-          <span class="project-status">Case Study · Sắp cập nhật</span>
+      <a class="project-card" href="/projects/victorycons/" aria-label="Xem case study VictoryCons">
+        <div class="project-image">
+          <img src="/victoryconsdatgiai.png" alt="Dự án SEO VictoryCons" loading="lazy" decoding="async">
         </div>
-      </article>
+        <div class="project-content">
+          <div class="label">Construction · SEO</div>
+          <h3>VictoryCons</h3>
+          <p>Triển khai SEO từ giai đoạn website mới, tập trung vào lĩnh vực phát triển dự án và thầu xây dựng.</p>
+          <span class="project-status">Xem case study →</span>
+        </div>
+      </a>
 
-      <article class="project-card">
-        <div class="project-placeholder">Hình ảnh dự án</div>
-        <div class="project-content">
-          <div class="label">Dự án 02</div>
-          <h3>Đang cập nhật</h3>
-          <p>Thông tin và kết quả dự án sẽ được bổ sung.</p>
-          <span class="project-status">Case Study · Sắp cập nhật</span>
+      <a class="project-card" href="/projects/necs/" aria-label="Xem case study NECS">
+        <div class="project-image">
+          <img src="/kho-necs.jpg" alt="Dự án SEO NECS" loading="lazy" decoding="async">
         </div>
-      </article>
-
-      <article class="project-card">
-        <div class="project-placeholder">Hình ảnh dự án</div>
         <div class="project-content">
-          <div class="label">Dự án 03</div>
-          <h3>Đang cập nhật</h3>
-          <p>Thông tin và kết quả dự án sẽ được bổ sung.</p>
-          <span class="project-status">Case Study · Sắp cập nhật</span>
+          <div class="label">Cold Storage · Logistics · B2B</div>
+          <h3>NECS</h3>
+          <p>Phát triển SEO cho doanh nghiệp kho lạnh và Logistics, tập trung tối ưu website, nội dung chuyên ngành và thứ hạng từ khóa dịch vụ.</p>
+          <span class="project-status">Xem case study →</span>
         </div>
-      </article>
+      </a>
 
     </div>
+
+    <div class="recovery-note">
+      <div class="label">SEO Recovery · YMYL</div>
+      <h3>Dự án phục hồi SEO sau cập nhật thuật toán Google</h3>
+      <p>Bên cạnh các dự án xây dựng SEO từ giai đoạn ban đầu, tôi từng tiếp quản dự án KGIN trong lĩnh vực YMYL và triển khai phương án phục hồi sau ảnh hưởng của các đợt cập nhật thuật toán Google.</p>
+      <a href="/projects/kgin/">Xem case study KGIN →</a>
+    </div>
+
   </section>
 
 </main>
