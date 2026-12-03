@@ -2810,6 +2810,51 @@
     font-weight:800;
   }
 
+
+  /* CASE STUDY LINKS */
+
+  .fp-case-actions{
+    margin-top:auto;
+    padding-top:18px;
+  }
+
+  .fp-case-link{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:12px 15px;
+    border:1px solid #ccdddb;
+    border-radius:12px;
+    background:#f2f7f6;
+    color:var(--teal);
+    text-decoration:none;
+    font-size:13px;
+    font-weight:800;
+    line-height:1.4;
+    transition:background .2s ease,border-color .2s ease,color .2s ease;
+  }
+
+  .fp-case-link:hover{
+    background:var(--teal);
+    border-color:var(--teal);
+    color:white;
+  }
+
+  .fp-case-link:focus-visible{
+    outline:3px solid var(--teal);
+    outline-offset:3px;
+  }
+
+  .fp-case-link span[aria-hidden]{
+    font-size:18px;
+    line-height:1;
+  }
+
+  @media print{
+    .fp-case-actions{display:none!important}
+  }
+
   @media(max-width:980px){
     .fp-grid{
       grid-template-columns:repeat(2,1fr);
@@ -2998,6 +3043,14 @@
             đạt vị trí Top 1.
           </p>
 
+
+          <div class="fp-case-actions">
+            <a class="fp-case-link" href="/projects/mg-motor/" aria-label="Xem case study MG Motor">
+              <span>Xem case study</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
         </div>
 
       </article>
@@ -3081,6 +3134,14 @@
               Website from zero
             </span>
 
+          </div>
+
+
+          <div class="fp-case-actions">
+            <a class="fp-case-link" href="/projects/victorycons/" aria-label="Xem case study VictoryCons">
+              <span>Xem case study</span>
+              <span aria-hidden="true">→</span>
+            </a>
           </div>
 
         </div>
@@ -3170,6 +3231,14 @@
 
           </div>
 
+
+          <div class="fp-case-actions">
+            <a class="fp-case-link" href="/projects/aztax/" aria-label="Xem case study AZTAX">
+              <span>Xem case study</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
         </div>
 
       </article>
@@ -3255,6 +3324,14 @@
               Top 10
             </span>
 
+          </div>
+
+
+          <div class="fp-case-actions">
+            <a class="fp-case-link" href="/projects/lt-pacific/" aria-label="Xem case study LT Pacific">
+              <span>Xem case study</span>
+              <span aria-hidden="true">→</span>
+            </a>
           </div>
 
         </div>
@@ -3348,6 +3425,14 @@
 
           </div>
 
+
+          <div class="fp-case-actions">
+            <a class="fp-case-link" href="/projects/kgin/" aria-label="Xem case study KGIN">
+              <span>Xem case study</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
         </div>
 
       </article>
@@ -3437,6 +3522,14 @@
               Top 10
             </span>
 
+          </div>
+
+
+          <div class="fp-case-actions">
+            <a class="fp-case-link" href="/projects/necs/" aria-label="Xem case study NECS">
+              <span>Xem case study</span>
+              <span aria-hidden="true">→</span>
+            </a>
           </div>
 
         </div>
