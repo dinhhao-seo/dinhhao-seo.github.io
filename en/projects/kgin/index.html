@@ -1,0 +1,1207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>KGIN – SEO Recovery Case Study | Đình Hảo</title>
+
+<meta name="description" content="KGIN case study: YMYL SEO recovery, content restructuring and stronger brand trust.">
+
+<link rel="canonical" href="https://dinhhao-seo.github.io/en/projects/kgin/">
+
+<style>
+:root{
+  --navy:#0f2746;
+  --teal:#2f7d7a;
+  --muted:#687381;
+  --line:#dde5eb;
+  --soft:#f3f5f7;
+  --max:1180px;
+  --shadow:0 18px 50px rgba(15,39,70,.10)
+}
+
+*{
+  box-sizing:border-box
+}
+
+body{
+  margin:0;
+  color:var(--navy);
+  background:#fbfcfd;
+  font:16px/1.7 Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif
+}
+
+.wrap{
+  width:min(1100px,calc(100% - 40px));
+  margin:auto
+}
+
+a{
+  color:var(--teal);
+  text-decoration:none;
+  font-weight:700
+}
+
+/* HEADER */
+
+.nav{
+  position:sticky;
+  top:0;
+  z-index:40;
+  background:rgba(255,255,255,.78);
+  backdrop-filter:blur(16px);
+  border-bottom:1px solid rgba(221,229,235,.75)
+}
+
+.nav-inner{
+  width:min(var(--max),calc(100% - 48px));
+  height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
+  position:relative
+}
+
+.nav a{
+  color:inherit;
+  text-decoration:none;
+  font-weight:inherit
+}
+
+.nav .brand{
+  color:var(--navy);
+  font-weight:800
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-weight:800;
+  color:var(--navy);
+  letter-spacing:-.02em
+}
+
+.brand-mark{
+  width:38px;
+  height:38px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  color:white;
+  background:linear-gradient(145deg,var(--navy),var(--teal));
+  box-shadow:0 8px 22px rgba(15,39,70,.2)
+}
+
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:24px;
+  font-size:13px;
+  color:#425064
+}
+
+.nav-links a{
+  position:relative;
+  padding:8px 0
+}
+
+.nav-links a:after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:100%;
+  bottom:1px;
+  height:2px;
+  background:var(--teal);
+  transition:.25s ease
+}
+
+.nav-links a:hover,
+.nav-links a.active{
+  color:var(--navy)
+}
+
+.nav-links a:hover:after,
+.nav-links a.active:after{
+  right:0
+}
+
+.nav-actions{
+  display:flex;
+  align-items:center;
+  gap:10px
+}
+
+.nav button{
+  font:inherit
+}
+
+.nav svg{
+  display:block
+}
+
+.icon-btn,
+.print-btn{
+  border:1px solid var(--line);
+  background:white;
+  color:var(--navy);
+  min-height:42px;
+  border-radius:12px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  cursor:pointer;
+  transition:.2s ease
+}
+
+.icon-btn{
+  width:42px
+}
+
+.nav .icon-btn{
+  color:var(--navy)
+}
+
+.nav .print-btn{
+  padding:0 14px;
+  font-weight:700;
+  font-size:13px
+}
+
+.icon-btn:hover,
+.print-btn:hover{
+  transform:translateY(-1px);
+  border-color:#b9c9d4;
+  box-shadow:0 8px 22px rgba(15,39,70,.09)
+}
+
+.menu{
+  display:none
+}
+
+/* MAIN CONTENT */
+
+main{
+  padding:58px 0 65px
+}
+
+.hero{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:34px;
+  align-items:center
+}
+
+.label{
+  color:var(--teal);
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.13em;
+  font-weight:800
+}
+
+h1{
+  font-size:clamp(44px,7vw,78px);
+  line-height:1.04;
+  letter-spacing:-.05em;
+  margin:12px 0 16px
+}
+
+h2{
+  font-size:32px;
+  line-height:1.18;
+  margin:5px 0 22px
+}
+
+p{
+  margin:0;
+  color:var(--muted)
+}
+
+p+p{
+  margin-top:12px
+}
+
+.hero-image{
+  overflow:hidden;
+  border:1px solid var(--line);
+  border-radius:20px;
+  background:var(--soft)
+}
+
+.hero-image img{
+  display:block;
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover
+}
+
+/* STATS */
+
+.stats{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+  margin-top:30px
+}
+
+.stat,
+.panel{
+  border:1px solid var(--line);
+  background:white;
+  border-radius:18px;
+  padding:26px
+}
+
+.stat{
+  min-width:0
+}
+
+.stat strong{
+  display:block;
+  font-size:clamp(28px,4vw,48px);
+  letter-spacing:-.05em;
+  line-height:1.1;
+  color:var(--teal)
+}
+
+.stat span{
+  display:block;
+  font-size:14px;
+  color:var(--muted);
+  margin-top:7px
+}
+
+/* PROJECT DETAILS */
+
+section{
+  margin-top:44px
+}
+
+.panel dl{
+  margin:0;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px
+}
+
+dt{
+  font-size:13px;
+  color:var(--muted)
+}
+
+dd{
+  margin:3px 0 0;
+  font-weight:750
+}
+
+.panel ul{
+  margin:12px 0 0;
+  padding-left:22px
+}
+
+.panel li+li{
+  margin-top:8px
+}
+
+.panel h3{
+  margin:25px 0 5px;
+  font-size:18px
+}
+
+.panel p,
+.panel li{
+  color:var(--muted)
+}
+
+.panel strong{
+  color:var(--navy)
+}
+
+/* STRATEGY */
+
+.phase-stack{
+  display:grid;
+  gap:14px
+}
+
+.phase{
+  display:grid;
+  grid-template-columns:46px minmax(0,1fr);
+  align-items:start;
+  gap:16px
+}
+
+.phase-no{
+  display:grid;
+  place-items:center;
+  width:46px;
+  height:46px;
+  border:1px solid #cbe0de;
+  border-radius:12px;
+  background:#edf5f4;
+  color:var(--teal);
+  font-weight:800
+}
+
+.phase h3{
+  margin:3px 0 10px;
+  font-size:20px;
+  line-height:1.35
+}
+
+.phase ul{
+  margin-top:0
+}
+
+.phase-note{
+  margin-top:16px;
+  padding:14px 16px;
+  background:#edf5f4;
+  border-left:3px solid var(--teal);
+  border-radius:0 10px 10px 0
+}
+
+/* RESULTS */
+
+.result-number{
+  font-size:clamp(36px,6vw,64px);
+  line-height:1.1;
+  font-weight:850;
+  color:var(--teal);
+  letter-spacing:-.04em
+}
+
+.results-image{
+  margin:24px 0 0
+}
+
+.results-image img{
+  display:block;
+  width:100%;
+  height:auto;
+  border:1px solid var(--line);
+  border-radius:12px;
+  transition:opacity .2s ease
+}
+
+.results-image a:hover img{
+  opacity:.9
+}
+
+figcaption,
+.note{
+  font-size:13px;
+  color:var(--muted)
+}
+
+figcaption{
+  text-align:center;
+  margin-top:9px
+}
+
+.note{
+  margin-top:16px
+}
+
+/* KEY TAKEAWAYS */
+
+.perspective{
+  border-left:3px solid var(--teal);
+  padding:22px 26px;
+  background:#edf5f4;
+  border-radius:0 14px 14px 0
+}
+
+.perspective h3{
+  font-size:21px;
+  color:var(--navy);
+  margin:0 0 10px;
+  line-height:1.35
+}
+
+.perspective p{
+  color:var(--navy)
+}
+
+.back-link{
+  margin-top:38px
+}
+
+.footer{
+  border-top:1px solid var(--line);
+  padding:24px 0;
+  color:var(--muted)
+}
+
+/* ANIMATION */
+
+.rise{
+  animation:rise .55s ease both
+}
+
+@keyframes rise{
+  from{
+    opacity:0;
+    transform:translateY(12px)
+  }
+  to{
+    opacity:1;
+    transform:none
+  }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:980px){
+
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:64px;
+    right:0;
+    min-width:220px;
+    padding:12px;
+    background:rgba(255,255,255,.98);
+    border:1px solid var(--line);
+    border-radius:16px;
+    box-shadow:var(--shadow);
+    flex-direction:column;
+    align-items:stretch;
+    gap:2px
+  }
+
+  .nav-links.open{
+    display:flex
+  }
+
+  .nav-links a{
+    padding:10px 12px;
+    border-radius:10px
+  }
+
+  .nav-links a:hover{
+    background:var(--soft)
+  }
+
+  .menu{
+    display:inline-flex
+  }
+
+}
+
+@media(max-width:720px){
+
+  .nav-inner{
+    height:66px;
+    width:calc(100% - 32px)
+  }
+
+  .print-btn span{
+    display:none
+  }
+
+  main{
+    padding-top:34px
+  }
+
+  .hero{
+    grid-template-columns:1fr
+  }
+
+  .stats{
+    grid-template-columns:1fr;
+    gap:10px
+  }
+
+  .stat,
+  .panel{
+    padding:18px
+  }
+
+  .stat strong{
+    font-size:clamp(24px,7vw,38px)
+  }
+
+  .stat span{
+    font-size:12px
+  }
+
+  section{
+    margin-top:30px
+  }
+
+  h2{
+    font-size:27px
+  }
+
+  .phase{
+    grid-template-columns:1fr;
+    gap:10px
+  }
+
+  .phase h3{
+    font-size:18px
+  }
+
+  .panel dl{
+    grid-template-columns:1fr
+  }
+
+  .perspective{
+    padding:18px 20px
+  }
+
+}
+
+@media(max-width:360px){
+
+  .nav-inner{
+    gap:10px
+  }
+
+  .nav-actions{
+    gap:6px
+  }
+
+  .brand{
+    gap:8px
+  }
+
+  .nav .print-btn{
+    padding:0 8px
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  .rise{
+    animation:none
+  }
+
+}
+
+@media print{
+
+  .nav,
+  .back-link{
+    display:none!important
+  }
+
+  .stats{
+    grid-template-columns:repeat(3,minmax(0,1fr))
+  }
+
+  .phase,
+  .stat,
+  figure{
+    break-inside:avoid
+  }
+
+  .rise{
+    animation:none
+  }
+
+}
+
+</style>
+  <link rel="alternate" hreflang="vi" href="https://dinhhao-seo.github.io/projects/kgin/">
+  <link rel="alternate" hreflang="en" href="https://dinhhao-seo.github.io/en/projects/kgin/">
+  <link rel="alternate" hreflang="x-default" href="https://dinhhao-seo.github.io/projects/kgin/">
+
+<!-- Bilingual navigation -->
+<style>
+  .lang-switch{display:inline-flex;align-items:center;flex-shrink:0;gap:2px;padding:3px;border:1px solid var(--line,#dde5eb);border-radius:11px;background:#fff;color:var(--navy,#0f2746);font-size:12px;font-weight:700;line-height:1;white-space:nowrap}
+  .lang-switch a{display:inline-flex;min-height:32px;min-width:29px;align-items:center;justify-content:center;border-radius:7px;padding:0 5px;text-decoration:none;color:inherit}
+  .lang-switch a[aria-current="page"]{background:var(--navy,#0f2746);color:#fff}
+  .lang-switch a:not([aria-current="page"]):hover{background:var(--soft,#f3f5f7)}
+  .lang-switch a:focus-visible{outline:2px solid var(--teal,#2f7d7a);outline-offset:2px}
+  @media(min-width:981px) and (max-width:1240px){
+    .nav-links{display:none;position:absolute;top:64px;right:0;min-width:250px;padding:12px;background:rgba(255,255,255,.98);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:2px}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:10px 12px;border-radius:10px}
+    .menu{display:inline-flex}
+  }
+  @media(min-width:1241px){.nav-links{gap:14px;white-space:nowrap}.brand,.nav-actions{flex-shrink:0}.nav-inner{gap:12px}}
+  @media(max-width:480px){.nav-inner{gap:8px}.nav-actions{gap:5px}.nav .brand{gap:8px;white-space:nowrap}.lang-switch{padding:2px;font-size:11px}.lang-switch a{min-width:25px;min-height:30px;padding:0 4px}.nav-actions .icon-btn{width:34px;min-height:36px}.nav-actions .print-btn{padding:0 7px;min-height:36px}}
+  @media(max-width:400px){.nav-actions .print-btn{display:none}}
+  @media print{.lang-switch{display:none!important}}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<nav class="nav" aria-label="Main navigation">
+
+  <div class="wrap nav-inner">
+
+    <a class="brand" href="/en/#main" aria-label="Đình Hảo — Home">
+      <span class="brand-mark">H.</span>
+      <span>Đình Hảo</span>
+    </a>
+
+    <div class="nav-links" id="navLinks">
+
+      <a href="/en/#about">About</a>
+      <a href="/en/#brands">Brands</a>
+      <a href="/en/#career-experience">Experience</a>
+      <a href="/en/#featured-projects" class="active">Projects</a>
+      <a href="/en/#skills">Skills</a>
+      <a href="/en/#career-education">Education</a>
+
+    </div>
+
+    <div class="nav-actions">
+
+      <button class="icon-btn menu" type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+
+        </svg>
+
+      </button>
+
+      <a class="icon-btn" href="mailto:tdhao81@gmail.com" aria-label="Send email">
+
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+
+          <path d="M4 5h16v14H4z"/>
+          <path d="m4 6 8 7 8-7"/>
+
+        </svg>
+
+      </a>
+
+      <div class="lang-switch" role="group" aria-label="Language"><a href="/projects/kgin/" lang="vi" hreflang="vi" aria-label="Tiếng Việt">VI</a><a href="/en/projects/kgin/" lang="en" hreflang="en" aria-current="page" aria-label="English">EN</a></div>
+        <button class="print-btn" type="button" id="printBtn">
+
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+
+          <path d="M7 8V3h10v5M7 17H4V9h16v8h-3"/>
+          <path d="M7 14h10v7H7z"/>
+
+        </svg>
+
+        <span>Print / PDF</span>
+
+      </button>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<main class="wrap">
+
+  <!-- HERO -->
+
+  <div class="hero rise">
+
+    <div>
+
+      <div class="label">
+        SEO Recovery · E-commerce · YMYL · E-E-A-T
+      </div>
+
+      <h1>KGIN</h1>
+
+      <p>
+        Recovering SEO performance for a YMYL website after Google's algorithm updates by restructuring the site, improving content quality and strengthening brand trust.
+      </p>
+
+    </div>
+
+    <div class="hero-image">
+
+      <img src="/nuoc-hong-sam-kgin.jpg" alt="KGIN SEO project – Korean ginseng">
+
+    </div>
+
+  </div>
+
+  <!-- STATS -->
+
+  <div class="stats rise">
+
+    <div class="stat">
+
+      <strong>80%</strong>
+
+      <span>Product keywords in Top 10</span>
+
+    </div>
+
+    <div class="stat">
+
+      <strong>Month 7</strong>
+
+      <span>Project takeover</span>
+
+    </div>
+
+    <div class="stat">
+
+      <strong>YMYL</strong>
+
+      <span>SEO Recovery &amp; E-E-A-T</span>
+
+    </div>
+
+  </div>
+
+  <!-- 01 PROJECT OVERVIEW -->
+
+  <section>
+
+    <div class="label">01 / Project Overview</div>
+
+    <h2>Project Overview</h2>
+
+    <div class="panel">
+
+      <dl>
+
+        <div>
+          <dt>Brand</dt>
+          <dd>KGIN</dd>
+        </div>
+
+        <div>
+          <dt>Industry</dt>
+          <dd>Korean ginseng &amp; health supplements</dd>
+        </div>
+
+        <div>
+          <dt>Business model</dt>
+          <dd>E-commerce · YMYL</dd>
+        </div>
+
+        <div>
+          <dt>Role</dt>
+          <dd>Took over and executed SEO from month seven</dd>
+        </div>
+
+        <div>
+          <dt>Initial situation</dt>
+          <dd>Significant decline following algorithm updates</dd>
+        </div>
+
+        <div>
+          <dt>Focus</dt>
+          <dd>SEO Recovery, Content Quality, E-E-A-T</dd>
+        </div>
+
+      </dl>
+
+    </div>
+
+  </section>
+
+  <!-- 02 INITIAL SITUATION -->
+
+  <section>
+
+    <div class="label">02 / Initial Situation</div>
+
+    <h2>Project Background</h2>
+
+    <div class="panel">
+
+      <p>
+        KGIN sells Korean ginseng and health supplements sourced from South Korea.
+      </p>
+
+      <p>
+        This was one of the more challenging projects I have managed because the site operates in the
+        <strong>YMYL (Your Money or Your Life)</strong> space – a category that demands high standards of accuracy and trustworthiness.
+      </p>
+
+      <p>
+        The website had invested in SEO but was severely affected by Google's late-2023 algorithm updates, including the Helpful Content Update. Many product pages were no longer indexed, and product keywords experienced substantial declines in rankings and search visibility.
+      </p>
+
+      <p>
+        I took over in month seven after the previous SEO specialist left mid-project. Although results were below expectations, the client maintained confidence in the team and gave us an opportunity to pursue a recovery plan.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- 03 CHALLENGES -->
+
+  <section>
+
+    <div class="label">03 / Key Challenges</div>
+
+    <h2>Project Challenges</h2>
+
+    <div class="panel">
+
+      <p>
+        My audit found that the website's technical SEO foundation was relatively sound. The main issues involved content strategy, site architecture and the brand's online trustworthiness.
+      </p>
+
+      <ul>
+
+        <li>
+          Inconsistent category structure and inappropriate product categorization.
+        </li>
+
+        <li>
+          Blog content expanded into diseases and health symptoms beyond the website's core source context.
+        </li>
+
+        <li>
+          Product content was promotional and emphasized benefits without an objective perspective.
+        </li>
+
+        <li>
+          Claims about ingredients and benefits lacked sufficient sources.
+        </li>
+
+        <li>
+          Insufficient documentation of product origin and legitimate importation.
+        </li>
+
+        <li>
+          Multiple satellite websites used the KGIN brand and similar designs, fragmenting the brand's presence.
+        </li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+  <!-- 04 STRATEGY -->
+
+  <section>
+
+    <div class="label">04 / SEO Strategy</div>
+
+    <h2>SEO Strategy</h2>
+
+    <div class="phase-stack">
+
+      <!-- PHASE 1 -->
+
+      <article class="panel phase">
+
+        <div class="phase-no">01</div>
+
+        <div>
+
+          <h3>
+            Restructuring the Website and Narrowing the Topical Scope
+          </h3>
+
+          <ul>
+
+            <li>
+              Reviewed the entire category structure and product catalogue.
+            </li>
+
+            <li>
+              Assigned each product to a primary category based on its attributes and intended uses.
+            </li>
+
+            <li>
+              Audited all existing blog content.
+            </li>
+
+            <li>
+              Removed articles about diseases, symptoms and health topics unrelated to the site's core focus.
+            </li>
+
+            <li>
+              Concentrated content resources on Korean ginseng and the product categories the business actually sells.
+            </li>
+
+          </ul>
+
+          <p class="phase-note">
+
+            <strong>Objective:</strong>
+
+            Create a consistent information architecture with a clear scope of expertise aligned with the website's business purpose.
+
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- PHASE 2 -->
+
+      <article class="panel phase">
+
+        <div class="phase-no">02</div>
+
+        <div>
+
+          <h3>
+            Rebuilding Product Content with a People-First Approach
+          </h3>
+
+          <p>
+            Rather than maximizing promotional claims, I shifted the content strategy toward objective information that helps users make informed purchasing decisions.
+          </p>
+
+          <ul style="margin-top:12px">
+
+            <li>
+              Analyzed the benefits and limitations of each product.
+            </li>
+
+            <li>
+              Clarified the intended audience and situations that require caution.
+            </li>
+
+            <li>
+              Examined ingredients and their effects using credible sources.
+            </li>
+
+            <li>
+              Distinguished between the effects of individual ingredients and proven effects of the actual product.
+            </li>
+
+            <li>
+              Added documentation of product origin and legitimate importation.
+            </li>
+
+            <li>
+              Researched and answered real customer questions before purchase.
+            </li>
+
+            <li>
+              Limited exaggerated advertising language and unsupported health claims.
+            </li>
+
+          </ul>
+
+          <p class="phase-note">
+
+            <strong>Content principle:</strong>
+
+            Help the right customers choose the right products rather than trying to sell to everyone.
+
+          </p>
+
+        </div>
+
+      </article>
+
+      <!-- PHASE 3 -->
+
+      <article class="panel phase">
+
+        <div class="phase-no">03</div>
+
+        <div>
+
+          <h3>
+            Consolidating Digital Assets and Strengthening Brand Trust
+          </h3>
+
+          <p>
+            Rather than maintaining several similarly positioned websites under the same brand, I chose to focus resources on a single official website.
+          </p>
+
+          <ul style="margin-top:12px">
+
+            <li>
+              Consolidated satellite websites using 301 redirects to relevant destination pages.
+            </li>
+
+            <li>
+              Standardized KGIN's brand information across online platforms.
+            </li>
+
+            <li>
+              Increased the publication of genuine customer feedback on social media.
+            </li>
+
+            <li>
+              Made product origin and import documentation transparent.
+            </li>
+
+            <li>
+              Implemented digital PR and guest posts on topically relevant platforms, using the team's established approach.
+            </li>
+
+          </ul>
+
+          <p class="phase-note">
+
+            <strong>Objective:</strong>
+
+            Improve trust, consistency and the brand's digital presence.
+
+          </p>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
+
+  <!-- 05 RESULTS -->
+
+  <section>
+
+    <div class="label">05 / Results</div>
+
+    <h2>Results</h2>
+
+    <div class="panel">
+
+      <div class="result-number">80%</div>
+
+      <p>
+        <strong>of product keywords reached Google’s Top 10.</strong>
+      </p>
+
+      <ul>
+
+        <li>
+          Recovered website visibility following the impact of the Helpful Content Update.
+        </li>
+
+        <li>
+          Improved brand presence in Google AI Overviews.
+        </li>
+
+      </ul>
+
+      <figure class="results-image">
+
+        <a href="/kginbc.jpg" target="_blank" rel="noopener" aria-label="Open the KGIN SEO report image">
+
+          <img
+            src="/kginbc.jpg"
+            alt="KGIN SEO performance report"
+            loading="lazy"
+            decoding="async"
+          >
+
+        </a>
+
+        <figcaption>
+          KGIN SEO performance report during the project.
+        </figcaption>
+
+      </figure>
+
+      <p class="note">
+        Note: Figures were recorded during the project and may change over time. I stand by their accuracy at the time of reporting.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- 06 KEY TAKEAWAYS -->
+
+  <section>
+
+    <div class="label">06 / Key Takeaways</div>
+
+    <h2>Key Takeaways</h2>
+
+    <div class="perspective">
+
+      <h3>
+        Trust Is Fundamental to SEO in YMYL
+      </h3>
+
+      <p>
+        For YMYL websites, producing more content and building more backlinks cannot replace accurate information and genuine business credibility.
+      </p>
+
+      <p>
+        KGIN taught me that recovering from an algorithm update is not simply a matter of SEO optimization; it also requires reassessing how the business provides information and builds customer trust.
+      </p>
+
+      <p>
+        Rather than expanding topics to attract traffic at any cost, I prioritize content aligned with the business's genuine expertise, transparent information and users' real needs.
+      </p>
+
+      <p>
+
+        <strong>
+          In YMYL, trust is not merely an SEO consideration; it is a business responsibility to customers.
+        </strong>
+
+      </p>
+
+    </div>
+
+  </section>
+
+  <div class="back-link">
+
+    <a href="/en/#featured-projects">
+      ← View all SEO projects
+    </a>
+
+  </div>
+
+</main>
+
+<footer class="footer">
+
+  <div class="wrap">
+    Đình Hảo · SEO Specialist
+  </div>
+
+</footer>
+
+<script>
+
+const menuBtn = document.getElementById('menuBtn');
+const navLinks = document.getElementById('navLinks');
+
+menuBtn.addEventListener('click', () => {
+
+  const open = navLinks.classList.toggle('open');
+
+  menuBtn.setAttribute('aria-expanded', String(open));
+
+});
+
+navLinks.querySelectorAll('a').forEach(a => {
+
+  a.addEventListener('click', () => {
+
+    navLinks.classList.remove('open');
+
+    menuBtn.setAttribute('aria-expanded', 'false');
+
+  });
+
+});
+
+document.getElementById('printBtn').addEventListener('click', () => {
+
+  window.print();
+
+});
+
+</script>
+
+</body>
+</html>
