@@ -1270,6 +1270,61 @@
     }
 
 
+    /* Make each certificate row an accessible link to its evidence folder. */
+    .cert-list li{
+      position:relative;
+      cursor:pointer;
+      transition:background .2s ease,box-shadow .2s ease;
+    }
+
+    .cert-link{
+      color:var(--navy);
+      text-decoration:none;
+      transition:color .2s ease;
+    }
+
+    .cert-link::after{
+      content:"";
+      position:absolute;
+      inset:0;
+      z-index:1;
+    }
+
+    .cert-arrow{
+      display:inline-block;
+      margin-left:6px;
+      color:var(--teal);
+      font-size:12px;
+      opacity:.65;
+      transition:opacity .2s ease,transform .2s ease;
+    }
+
+    .cert-list li:hover{
+      background:#f2f7f6;
+      box-shadow:0 0 0 6px #f2f7f6;
+      border-radius:8px;
+    }
+
+    .cert-list li:hover .cert-link,
+    .cert-list li:focus-within .cert-link{
+      color:var(--teal);
+    }
+
+    .cert-list li:hover .cert-arrow,
+    .cert-list li:focus-within .cert-arrow{
+      opacity:1;
+      transform:translate(2px,-2px);
+    }
+
+    .cert-list li:focus-within{
+      outline:2px solid var(--teal);
+      outline-offset:3px;
+    }
+
+    @media print{
+      .cert-arrow{display:none}
+    }
+
     /* =========================
        CONTACT
     ========================= */
@@ -3920,9 +3975,9 @@
 
               <li>
 
-                <span class="cert-name">
-                  HubSpot SEO II Certified
-                </span>
+                <a class="cert-name cert-link" href="https://drive.google.com/drive/folders/13t2c8JSIIVQlfggkR_4tGLbUbELO3j9M" target="_blank" rel="noopener noreferrer" title="Mở thư mục chứng chỉ trên Google Drive">
+                  HubSpot SEO II Certified <span class="cert-arrow" aria-hidden="true">↗</span>
+                </a>
 
                 <span class="cert-detail">
                   HubSpot · 12/2024 – 12/2027
@@ -3933,9 +3988,9 @@
 
               <li>
 
-                <span class="cert-name">
-                  Content Marketing Certification
-                </span>
+                <a class="cert-name cert-link" href="https://drive.google.com/drive/folders/13t2c8JSIIVQlfggkR_4tGLbUbELO3j9M" target="_blank" rel="noopener noreferrer" title="Mở thư mục chứng chỉ trên Google Drive">
+                  Content Marketing Certification <span class="cert-arrow" aria-hidden="true">↗</span>
+                </a>
 
                 <span class="cert-detail">
                   HubSpot · 12/2024 – 01/2027
@@ -3946,9 +4001,9 @@
 
               <li>
 
-                <span class="cert-name">
-                  Google Analytics Certification
-                </span>
+                <a class="cert-name cert-link" href="https://drive.google.com/drive/folders/13t2c8JSIIVQlfggkR_4tGLbUbELO3j9M" target="_blank" rel="noopener noreferrer" title="Mở thư mục chứng chỉ trên Google Drive">
+                  Google Analytics Certification <span class="cert-arrow" aria-hidden="true">↗</span>
+                </a>
 
                 <span class="cert-detail">
                   Google
@@ -3959,9 +4014,9 @@
 
               <li>
 
-                <span class="cert-name">
-                  Google Ads Certifications
-                </span>
+                <a class="cert-name cert-link" href="https://drive.google.com/drive/folders/13t2c8JSIIVQlfggkR_4tGLbUbELO3j9M" target="_blank" rel="noopener noreferrer" title="Mở thư mục chứng chỉ trên Google Drive">
+                  Google Ads Certifications <span class="cert-arrow" aria-hidden="true">↗</span>
+                </a>
 
                 <span class="cert-detail">
                   Coursera
@@ -3972,9 +4027,9 @@
 
               <li>
 
-                <span class="cert-name">
-                  Increase SEO Traffic with WordPress
-                </span>
+                <a class="cert-name cert-link" href="https://drive.google.com/drive/folders/13t2c8JSIIVQlfggkR_4tGLbUbELO3j9M" target="_blank" rel="noopener noreferrer" title="Mở thư mục chứng chỉ trên Google Drive">
+                  Increase SEO Traffic with WordPress <span class="cert-arrow" aria-hidden="true">↗</span>
+                </a>
 
                 <span class="cert-detail">
                   Coursera
@@ -4017,7 +4072,9 @@
               </p>
 
               <h2>
-                Sẵn sàng cho những cơ hội và thử thách mới.
+                SEO cần người
+                <span>làm tới kết quả</span>,
+                không chỉ làm checklist.
               </h2>
 
               <p class="contact-copy">
