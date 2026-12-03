@@ -2652,6 +2652,9 @@
   }
 
   .fp-card{
+    position:relative;
+    isolation:isolate;
+    cursor:pointer;
     display:flex;
     flex-direction:column;
     overflow:hidden;
@@ -2835,6 +2838,21 @@
     transition:background .2s ease,border-color .2s ease,color .2s ease;
   }
 
+  /* Stretch the existing accessible link across its entire project card. */
+  .fp-case-link::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    z-index:5;
+    border-radius:inherit;
+  }
+
+  .fp-card:focus-within{
+    outline:3px solid var(--teal);
+    outline-offset:3px;
+  }
+
+  .fp-card:hover .fp-case-link,
   .fp-case-link:hover{
     background:var(--teal);
     border-color:var(--teal);
