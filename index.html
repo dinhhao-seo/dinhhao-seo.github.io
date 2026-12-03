@@ -2201,7 +2201,87 @@
       .career-logo img,.career-tool-mark img,.career-education-symbol img{print-color-adjust:exact}
     }
 
-  </style>
+  
+    /* =========================
+       ACHIEVEMENTS LINK
+    ========================= */
+
+    .achievement-card{
+      grid-column:1/-1;
+      display:flex;
+      align-items:center;
+      gap:18px;
+      padding:24px 28px;
+      border:1px solid var(--line);
+      border-radius:22px;
+      background:#fff;
+      color:var(--navy);
+      text-decoration:none;
+      transition:background .2s ease,border-color .2s ease,box-shadow .2s ease,transform .2s ease;
+    }
+
+    .achievement-card:hover{
+      background:#f2f7f6;
+      border-color:#b8d2d0;
+      box-shadow:0 12px 28px rgba(15,39,70,.08);
+      transform:translateY(-2px);
+    }
+
+    .achievement-card:focus-visible{
+      outline:3px solid var(--teal);
+      outline-offset:3px;
+    }
+
+    .achievement-icon{
+      flex:0 0 52px;
+      width:52px;
+      height:52px;
+      display:grid;
+      place-items:center;
+      color:var(--teal);
+      background:#e6f2ef;
+      border:1px solid #d5e7e4;
+      border-radius:14px;
+    }
+
+    .achievement-copy{flex:1;min-width:0}
+    .achievement-copy .small-label{margin:0 0 6px}
+    .achievement-copy h3{margin:0 0 5px;font-size:20px;line-height:1.35;color:var(--navy)}
+    .achievement-copy p:not(.small-label){margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+
+    .achievement-action{
+      flex-shrink:0;
+      font-size:13px;
+      color:var(--teal);
+      font-weight:800;
+      display:flex;
+      align-items:center;
+      gap:8px;
+    }
+
+    .achievement-action span{transition:transform .2s ease}
+    .achievement-card:hover .achievement-action span{transform:translate(2px,-2px)}
+
+    @media(max-width:620px){
+      .achievement-card{padding:18px;gap:12px;flex-wrap:wrap}
+      .achievement-copy{flex-basis:calc(100% - 70px)}
+      .achievement-action{margin-left:64px}
+      .achievement-copy h3{font-size:18px}
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      .achievement-card,.achievement-action span{transition:none}
+      .achievement-card:hover,.achievement-card:hover .achievement-action span{transform:none}
+    }
+
+    @media print{
+      .achievement-card{padding:4mm;border-radius:3mm;break-inside:avoid;box-shadow:none}
+      .achievement-icon{width:10mm;height:10mm;flex-basis:10mm}
+      .achievement-copy h3{font-size:10pt}
+      .achievement-copy p:not(.small-label),.achievement-action{font-size:7pt}
+    }
+
+</style>
 </head>
 
 <body>
@@ -3909,6 +3989,9 @@
     </section>
 
 
+
+
+
     <!-- =========================
          06 EDUCATION
     ========================== -->
@@ -3929,7 +4012,7 @@
           <div>
 
             <h2 class="section-title">
-              Nền tảng học vấn & chứng chỉ.
+              Học vấn, chứng chỉ &amp; thành tích.
             </h2>
 
           </div>
@@ -4040,6 +4123,25 @@
             </ul>
 
           </div>
+
+          <a class="achievement-card reveal" id="awards"
+             href="https://drive.google.com/drive/folders/1TypKl27WUneFPS34JE8uLKYGizDLzP4o"
+             target="_blank" rel="noopener noreferrer"
+             title="Mở thư mục thành tích trên Google Drive">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 3h8v5c0 3.3-1.8 5-4 5s-4-1.7-4-5V3Z"/>
+                <path d="M8 5H4v2c0 3 1.5 4.5 4.8 4.5M16 5h4v2c0 3-1.5 4.5-4.8 4.5M12 13v5M8 21h8M9 18h6v3"/>
+              </svg>
+            </span>
+            <div class="achievement-copy">
+              <p class="small-label">Achievements</p>
+              <h3>Thành tích tại SEODO &amp; DO CORP</h3>
+              <p>Một số giải thưởng và ghi nhận cá nhân, tập thể trong quá trình làm việc.</p>
+            </div>
+            <span class="achievement-action">Xem thành tích <span aria-hidden="true">↗</span></span>
+          </a>
+
 
 
         </div>
